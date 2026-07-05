@@ -1,0 +1,8 @@
+# R session/history artifacts
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+
+# OS cruft
+.DS_Store
