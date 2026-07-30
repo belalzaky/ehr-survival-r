@@ -2,8 +2,7 @@
 
 My first R project — a four-lap survival analysis of time-to-hypertension diagnosis, built on the same [Synthea](https://github.com/synthetichealth/synthea) synthetic patient data used in [synthea-ehr](https://github.com/belalzaky/synthea-ehr) and [ehr-ml](https://github.com/belalzaky/ehr-ml). Where ehr-ml asked "does this patient have hypertension?", this project asks a different question: "how long does it take?" — and whether that timeline differs by diabetes status, once you adjust for who's more likely to be diagnosed sooner just from being older or heavier.
 
-> First-year Pharmacology student at King's College London, building data skills in public.
-> Write-ups: [belalzaky.substack.com](https://belalzaky.substack.com) · [LinkedIn](https://www.linkedin.com/in/belalzaky)
+> Pharmacology BSc at King's College London. Full write-up and interactive version: [belalzaky.uk](https://belalzaky.uk) · [Substack](https://belalzaky.substack.com) · [LinkedIn](https://www.linkedin.com/in/belalzaky)
 
 ---
 
